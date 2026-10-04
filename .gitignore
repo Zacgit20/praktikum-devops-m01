@@ -4,4 +4,4 @@ __pycache__/
 .env
 *.log
 app.log
-ringkasan-log.txt
+ringkasan.log
