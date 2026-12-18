@@ -1,9 +1,6 @@
 import sys
 from pathlib import Path
 
-# supaya modul app di folder src/ bisa di-import
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-
 from app import app  # noqa: E402
 
 
